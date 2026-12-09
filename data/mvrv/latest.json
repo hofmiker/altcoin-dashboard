@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-08T18:44:54Z",
+  "fetchedAt": "2026-12-09T21:19:21Z",
   "source": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&frequency=1d&metrics=PriceUSD,CapMVRVCur,SplyCur,CapMrktCurUSD,AdrActCnt,ROI30d,ROI1yr&page_size=10000",
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "metricsAvailable": [
     "PriceUSD",
     "CapMVRVCur",
@@ -11,7 +11,7 @@
     "ROI30d",
     "ROI1yr"
   ],
-  "rowCount": 6548,
+  "rowCount": 6549,
   "data": [
     {
       "asset": "btc",
@@ -72040,6 +72040,17 @@
       "ROI1yr": "-47.05977490151601",
       "ROI30d": "-37.032030257588495",
       "SplyCur": "20122432.33816117"
+    },
+    {
+      "asset": "btc",
+      "time": "2026-12-08T00:00:00.000000000Z",
+      "AdrActCnt": "680881",
+      "CapMVRVCur": "0.920085582406717062",
+      "CapMrktCurUSD": "953065058679.174843822647098145",
+      "PriceUSD": "47362.3272697195",
+      "ROI1yr": "-47.76587096394413",
+      "ROI30d": "-36.82303591483624",
+      "SplyCur": "20122851.08482211"
     }
   ]
 }
