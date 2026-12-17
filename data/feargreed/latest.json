@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-16T17:31:53Z",
+  "fetchedAt": "2026-12-17T13:42:29Z",
   "source": "https://api.alternative.me/fng/?limit=0&format=json",
-  "asOf": "2026-12-16",
-  "rowCount": 3237,
+  "asOf": "2026-12-17",
+  "rowCount": 3238,
   "data": [
     {
       "value": "30",
@@ -16187,8 +16187,13 @@
     {
       "value": "6",
       "value_classification": "Extreme Fear",
-      "timestamp": "1797379200",
-      "time_until_update": "23288"
+      "timestamp": "1797379200"
+    },
+    {
+      "value": "8",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797465600",
+      "time_until_update": "37051"
     }
   ]
 }
